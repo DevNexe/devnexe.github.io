@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Nox is a Python-like scripting language with its own lexer, parser, bytecode compiler, and virtual machine.">
+  <title>Nox — a scripting language</title>
+  <link rel="icon" type="image/png" href="./static/icon.png">
+  <link rel="stylesheet" href="./static/css/styles.css">
+  <script src="./static/js/script.js" defer=""></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Nox home"><img src="static/icon.png" alt="Nox" class="logo"><span>Nox</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#examples">Examples</a><a href="#install">Install</a>
+      <a class="nav-github" href="https://github.com/devnexe/nox" target="_blank" rel="noreferrer">GitHub </a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        
+        <h1>Meet<br><span>Nox.</span></h1>
+        <p class="hero-lede">Nox is a Python-like scripting language developed as an independent project. It includes an interpreter, bytecode compiler, and virtual machine.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#install">Get started </a>
+          <a class="button button-secondary" href="https://github.com/devnexe/nox" target="_blank" rel="noreferrer">Explore on GitHub </a>
+        </div>
+        
+      </div>
+      <div class="code-window" aria-label="Nox code example">
+        <div class="window-bar"><span>hello.nox</span><button class="copy-button" type="button" aria-label="Copy code">Copy</button></div>
+        <pre><code><span class="line-no">1</span> <span class="comment"># A small start</span>
+<span class="line-no">2</span> <span class="variable">name</span> <span class="operator">=</span> <span class="fn">input</span>(<span class="string">"What's your name? "</span>)
+<span class="line-no">3</span>
+<span class="line-no">4</span> <span class="fn">display</span>(<span class="string">"Hello, "</span> <span class="operator">+</span> name)</code></pre>
+        <div class="terminal-output"><span class="terminal-label">OUTPUT</span><span class="prompt">›</span> Hello, world<span class="cursor"></span></div>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+
+    
+
+    <section class="section wrap" id="features">
+      <div class="section-heading"><div><h2>How Nox<br><span>is built.</span></h2></div><p>The project includes the components needed to read, interpret, and run Nox programs.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><h3>Python-like syntax</h3><p>The syntax may feel familiar if you have worked with Python. Examples below show the basics.</p></article>
+        <article class="feature-card"><h3>Interpreter and VM</h3><p>Nox includes a lexer, parser, AST interpreter, bytecode compiler, and virtual machine.</p></article>
+        <article class="feature-card"><h3>Several ways to run</h3><p>Run a script, open the REPL, or execute a project directory with an entry point.</p></article>
+      </div>
+    </section>
+
+    <section class="example-section" id="examples"><div class="wrap example-layout">
+      <div class="example-copy"><h2>A simple<br><span>example.</span></h2><p>Run Nox scripts from your terminal. The command line also includes tools for formatting, linting, profiling, and inspecting bytecode.</p><a class="text-link" href="https://github.com/devnexe/nox#usage" target="_blank" rel="noreferrer">Read the usage guide </a></div>
+      <div class="code-win" aria-label="Nox code example">
+        <div class="window-bar"><span>hello.nox</span><button class="copy-button" type="button" aria-label="Copy code">Copy</button></div>
+        <pre><code><span class="line-no">1</span><span class="kw">def</span> <span class="fn">greet</span>(name):
+<span class="line-no">2</span>    <span class="variable">message</span> <span class="operator">=</span> <span class="string">"Hello, "</span> <span class="operator">+</span> name
+<span class="line-no">3</span>    <span class="fn">display</span>(message)
+<span class="line-no">4</span>
+<span class="line-no">5</span><span class="fn">greet</span>(<span class="string">"Nox"</span>)</code></pre>
+        <div class="terminal-output"><span class="terminal-label">OUTPUT</span><span class="prompt">›</span> Hello, Nox<span class="cursor"></span></div>
+      </div>
+
+    </div></section>
+
+    <section class="section wrap install-section" id="install">
+      <div class="section-heading"><div><h2>Getting started<br><span>with Nox.</span></h2></div><p>Choose between a standalone executable and running the project from source.</p></div>
+      <div class="install-grid">
+        <article class="install-card"><div class="install-top"><span class="install-tag">NO PYTHON REQUIRED</span></div><h3>Standalone</h3><p>Download the executable for your platform from GitHub Releases. The standalone runtime does not require a Python installation.</p><a class="button button-primary" href="https://github.com/devnexe/nox/releases" target="_blank" rel="noreferrer">View releases </a></article>
+        <article class="install-card"><div class="install-top"><span class="install-tag">FROM SOURCE</span></div><h3>Run with Python</h3><p>Clone the repository and use the setup script to prepare the environment and install the project dependencies.</p><div class="install-command"><code>git clone https://github.com/devnexe/nox</code><button class="copy-button" type="button" aria-label="Copy command" data-copy="git clone https://github.com/devnexe/nox">Copy</button></div></article>
+      </div>
+      
+    </section>
+
+    <section class="cta wrap"><div><span class="section-kicker">Explore the project</span><h2>Learn more<br>about Nox.</h2></div><a class="button button-light" href="https://github.com/devnexe/nox" target="_blank" rel="noreferrer">View the repository </a></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><img src="static/icon.png" alt="Nox" class="logo-small"><span>Nox</span></a><span>Built with care, in the open.</span><div><a href="https://github.com/devnexe/nox/blob/main/LICENSE" target="_blank" rel="noreferrer">MIT License</a><a href="https://github.com/devnexe/nox" target="_blank" rel="noreferrer">GitHub</a></div></footer>
+
+
+</body></html>
