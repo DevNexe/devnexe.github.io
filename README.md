@@ -2,6 +2,8 @@
 
 A static website for the Nox project, built with HTML, CSS, and JavaScript. It has no build step or server-side dependencies and can be published with GitHub Pages.
 
+Maintained by [@DevNexe](https://github.com/DevNexe). See the [Nox project](https://github.com/DevNexe/Nox).
+
 ## Publish with GitHub Pages
 
 1. Add the website files to the repository you want to use for the site.
