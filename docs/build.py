@@ -81,7 +81,7 @@ def render(lang, entry, page, index, titles):
     result = result.replace('class="lang-def-item lang-item"', 'class="lang-item"')
     if lang == "ru":
         result = result.replace('placeholder="Search in documentation..."', 'placeholder="Поиск в документации..."').replace('aria-label="Search in documentation"', 'aria-label="Поиск в документации"')
-    values = {"title": esc(titles[slug]), "site_home": esc(relative(ROOT.parent / "index.html", page)),
+    values = {"title": esc(titles[slug]), "site_home": esc(relative(ROOT.parent, page) + "/"),
               "docs_home": esc(relative(docs_home, page)),
               "doc_label": "Документация" if lang == "ru" else "Documentation",
               "nav": nav, "content": content, "prev_href": prev_href, "prev_title": prev_title,
