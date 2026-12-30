@@ -1,0 +1,318 @@
+{
+  "en": [
+    {
+      "slug": "overview",
+      "title": "Nox Language"
+    },
+    {
+      "slug": "getting-started",
+      "title": "Getting Started"
+    },
+    {
+      "slug": "getting-started/setup",
+      "title": "Setup"
+    },
+    {
+      "slug": "getting-started/first-program",
+      "title": "First Program"
+    },
+    {
+      "slug": "getting-started/patterns",
+      "title": "Common Patterns"
+    },
+    {
+      "slug": "syntax",
+      "title": "Syntax"
+    },
+    {
+      "slug": "syntax/blocks",
+      "title": "Blocks"
+    },
+    {
+      "slug": "syntax/comments",
+      "title": "Comments"
+    },
+    {
+      "slug": "syntax/multiline-structures",
+      "title": "Multiline Structures"
+    },
+    {
+      "slug": "syntax/pass-statement",
+      "title": "Pass Statement"
+    },
+    {
+      "slug": "types",
+      "title": "Types"
+    },
+    {
+      "slug": "types/numbers-and-strings",
+      "title": "Numbers & Strings"
+    },
+    {
+      "slug": "types/string-slicing",
+      "title": "String Slicing"
+    },
+    {
+      "slug": "types/indexing-and-collections",
+      "title": "Indexing & Collections"
+    },
+    {
+      "slug": "types/none-type",
+      "title": "None Type"
+    },
+    {
+      "slug": "control-flow",
+      "title": "Control Flow"
+    },
+    {
+      "slug": "control-flow/if-else",
+      "title": "If-Else"
+    },
+    {
+      "slug": "control-flow/for-loops",
+      "title": "For Loops"
+    },
+    {
+      "slug": "control-flow/repeat",
+      "title": "Repeat"
+    },
+    {
+      "slug": "control-flow/match",
+      "title": "Match"
+    },
+    {
+      "slug": "control-flow/pass-statement",
+      "title": "Pass Statement"
+    },
+    {
+      "slug": "control-flow/try-except-finally",
+      "title": "Try / Except / Finally"
+    },
+    {
+      "slug": "control-flow/with",
+      "title": "With Statement"
+    },
+    {
+      "slug": "functions",
+      "title": "Functions"
+    },
+    {
+      "slug": "functions/define",
+      "title": "Define"
+    },
+    {
+      "slug": "functions/multiline-calls",
+      "title": "Multiline Calls"
+    },
+    {
+      "slug": "functions/lambda",
+      "title": "Lambda"
+    },
+    {
+      "slug": "functions/variadic",
+      "title": "Variadic Functions"
+    },
+    {
+      "slug": "functions/returning-none",
+      "title": "Returning None"
+    },
+    {
+      "slug": "functions/decorators",
+      "title": "Decorators"
+    },
+    {
+      "slug": "functions/async-await",
+      "title": "Async / Await"
+    },
+    {
+      "slug": "oop",
+      "title": "OOP"
+    },
+    {
+      "slug": "modules",
+      "title": "Modules"
+    },
+    {
+      "slug": "errors",
+      "title": "Errors"
+    },
+    {
+      "slug": "stdlib",
+      "title": "Stdlib"
+    },
+    {
+      "slug": "advanced",
+      "title": "Advanced"
+    },
+    {
+      "slug": "noxweb",
+      "title": "NoxWeb"
+    },
+    {
+      "slug": "noxgram",
+      "title": "NoxGram"
+    },
+    {
+      "slug": "noxdb",
+      "title": "NoxDB"
+    }
+  ],
+  "ru": [
+    {
+      "slug": "overview",
+      "title": "Язык Nox"
+    },
+    {
+      "slug": "getting-started",
+      "title": "Быстрый старт"
+    },
+    {
+      "slug": "getting-started/setup",
+      "title": "Установка"
+    },
+    {
+      "slug": "getting-started/first-program",
+      "title": "Первая программа"
+    },
+    {
+      "slug": "getting-started/patterns",
+      "title": "Общие паттерны"
+    },
+    {
+      "slug": "syntax",
+      "title": "Синтаксис"
+    },
+    {
+      "slug": "syntax/blocks",
+      "title": "Блоки"
+    },
+    {
+      "slug": "syntax/comments",
+      "title": "Комментарии"
+    },
+    {
+      "slug": "syntax/multiline-structures",
+      "title": "Многострочные структуры"
+    },
+    {
+      "slug": "syntax/pass-statement",
+      "title": "Оператор Pass"
+    },
+    {
+      "slug": "types",
+      "title": "Типы"
+    },
+    {
+      "slug": "types/numbers-and-strings",
+      "title": "Числа и строки"
+    },
+    {
+      "slug": "types/string-slicing",
+      "title": "Срезы строк"
+    },
+    {
+      "slug": "types/indexing-and-collections",
+      "title": "Индексирование и коллекции"
+    },
+    {
+      "slug": "types/none-type",
+      "title": "Тип None"
+    },
+    {
+      "slug": "control-flow",
+      "title": "Управление потоком"
+    },
+    {
+      "slug": "control-flow/if-else",
+      "title": "If-Else"
+    },
+    {
+      "slug": "control-flow/for-loops",
+      "title": "Цикл For"
+    },
+    {
+      "slug": "control-flow/repeat",
+      "title": "Цикл Repeat"
+    },
+    {
+      "slug": "control-flow/match",
+      "title": "Match"
+    },
+    {
+      "slug": "control-flow/pass-statement",
+      "title": "Оператор Pass"
+    },
+    {
+      "slug": "control-flow/try-except-finally",
+      "title": "Try / Except / Finally"
+    },
+    {
+      "slug": "control-flow/with",
+      "title": "With"
+    },
+    {
+      "slug": "functions",
+      "title": "Функции"
+    },
+    {
+      "slug": "functions/define",
+      "title": "Определение"
+    },
+    {
+      "slug": "functions/multiline-calls",
+      "title": "Многострочные вызовы"
+    },
+    {
+      "slug": "functions/lambda",
+      "title": "Lambda функции"
+    },
+    {
+      "slug": "functions/variadic",
+      "title": "Функции с переменными аргументами"
+    },
+    {
+      "slug": "functions/returning-none",
+      "title": "Возврат None"
+    },
+    {
+      "slug": "functions/decorators",
+      "title": "Декораторы"
+    },
+    {
+      "slug": "functions/async-await",
+      "title": "Async / Await"
+    },
+    {
+      "slug": "oop",
+      "title": "ООП"
+    },
+    {
+      "slug": "modules",
+      "title": "Модули"
+    },
+    {
+      "slug": "errors",
+      "title": "Ошибки"
+    },
+    {
+      "slug": "stdlib",
+      "title": "Стандартная библиотека"
+    },
+    {
+      "slug": "advanced",
+      "title": "Продвинутое"
+    },
+    {
+      "slug": "noxweb",
+      "title": "NoxWeb"
+    },
+    {
+      "slug": "noxgram",
+      "title": "NoxGram"
+    },
+    {
+      "slug": "noxdb",
+      "title": "NoxDB"
+    }
+  ]
+}

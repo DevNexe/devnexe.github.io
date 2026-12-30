@@ -1,0 +1,297 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Advanced Features - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="../index.html">Documentation</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Search in documentation..." aria-label="Search in documentation" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">EN</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="advanced.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="../ru/advanced.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../index.html">Overview</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Basics</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Getting Started</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Setup</a>
+    <a href="getting-started/first-program.html">First Program</a>
+    <a href="getting-started/patterns.html">Common Patterns</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html">Syntax</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Blocks</a>
+    <a href="syntax/comments.html">Comments</a>
+    <a href="syntax/multiline-structures.html">Multiline Structures</a>
+    <a href="syntax/pass-statement.html">Pass Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Types</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Numbers & Strings</a>
+    <a href="types/string-slicing.html">String Slicing</a>
+    <a href="types/indexing-and-collections.html">Indexing & Collections</a>
+    <a href="types/none-type.html">None Type</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Control Flow</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">For Loops</a>
+    <a href="control-flow/repeat.html">Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Pass Statement</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Functions</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Define</a>
+    <a href="functions/multiline-calls.html">Multiline Calls</a>
+    <a href="functions/lambda.html">Lambda</a>
+    <a href="functions/variadic.html">Variadic Functions</a>
+    <a href="functions/returning-none.html">Returning None</a>
+    <a href="functions/decorators.html">Decorators</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html" class="active" aria-current="page">Advanced</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">OOP</a>
+    <a href="modules.html">Modules</a>
+    <a href="errors.html">Errors</a>
+    <a href="stdlib.html">Stdlib</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Libraries</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>Advanced Features</h1>
+        </div>
+        <div id="page-body"><h1>Advanced Features</h1>
+<p>Nox provides constants, enums, comprehensions, closures, generators and native interoperability. These features build on ordinary expressions and functions.</p>
+<h2>Constants and enums</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">const LIMIT = 5
+enum Color:
+    RED
+    GREEN
+    BLUE = 5
+display(Color.RED, Color.GREEN, Color.BLUE)
+</code></pre></div>
+<p>Const prevents reassignment of the name. Enum values start at zero and increment after an explicit integer value.</p>
+<h2>Comprehensions</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">squares = [n ** 2 for n in range(5) if n % 2 == 0]
+lookup = {n: n ** 2 for n in range(3)}
+unique = {n % 3 for n in range(5)}
+values = (n + 1 for n in range(3))
+display(squares, lookup, unique, list(values))
+</code></pre></div>
+<p>List, set and dictionary comprehensions support filters and multiple for clauses. Generator expressions currently collect values before returning an iterator.</p>
+<h2>Scope and generators</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">define counter():
+    count = 0
+    define step():
+        nonlocal count
+        count += 1
+        result count
+    result step
+
+next_count = counter()
+display(next_count(), next_count())
+
+define numbers():
+    yield 1
+    yield 2
+display(list(numbers()))
+</code></pre></div>
+<p>Use <code>nonlocal</code> to rebind a name in an enclosing scope and <code>global</code> for a module-level name. Functions with <code>yield</code> collect their values during the call and return an iterator.</p>
+<h2>Operators and expressions</h2>
+<p>Arithmetic supports <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code> and <code>**</code>. Comparisons include <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code>, <code>in</code>, <code>not in</code>, <code>is</code> and <code>is not</code>. Bitwise operators are <code>&amp;</code>, <code>|</code>, <code>^</code>, <code>&lt;&lt;</code> and <code>&gt;&gt;</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">value = none
+fallback = 10 if value is none else value
+label = &quot;even&quot; if fallback % 2 == 0 else &quot;odd&quot;
+display(label)
+</code></pre></div>
+<p>Compound assignments update a named variable, for example <code>count += 1</code>. Assignment expressions use <code>:=</code>.</p>
+<h2>Native interface</h2>
+<p><code>clib.load(path)</code> loads a shared library or a header describing native functions. A loaded library exposes functions by name; <code>clib.call(lib, name, *args)</code> calls one explicitly. Header parsing maps C types to native types. <code>compiler.compile</code> can build a shared library from C or C++ when a compiler is available.
+Use <code>clib.buffer</code>, <code>pointer</code>, <code>ref</code>, <code>cast</code>, <code>deref</code>, <code>set_ref</code>, typed arrays and C type constants to represent memory. <code>clib.callback</code> creates a callable native callback. Match the ABI, argument types and ownership rules of the library. Keep buffers and callbacks alive while native code uses them.</p>
+<h2>Native buffers and callbacks</h2>
+<p><code>clib.buffer(size_or_data)</code> owns mutable memory. Its <code>read(size=none, offset=0)</code> and <code>write(data, offset=0)</code> methods check bounds. <code>close()</code> releases the buffer; <code>address</code> exposes its address. <code>clib.bytes_buffer(data)</code> creates a buffer from bytes.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">connect clib
+with clib.buffer(8) as buf:
+    buf.write(&quot;Hello&quot;)
+    display(buf.read(5))
+</code></pre></div>
+<p><code>clib.int_ref</code>, <code>uint_ref</code>, <code>float_ref</code> and <code>double_ref</code> create scalar references. Use <code>pointer</code>, <code>ref</code>, <code>cast</code>, <code>deref</code> and <code>set_ref</code> for pointer operations. Typed array helpers include <code>int_array</code>, <code>uint_array</code>, <code>float_array</code> and <code>byte_array</code>.
+<code>c_string</code>, <code>c_string_array</code>, <code>string_buffer</code> and <code>buffer_text</code> help pass text. <code>copy_bytes(pointer, size)</code> copies native bytes. Type constants include <code>c_int</code>, <code>c_uint</code>, <code>c_float</code>, <code>c_double</code>, <code>c_char_p</code>, <code>c_void_p</code> and fixed-width integer types.
+<code>clib.callback(fn, restype=none, argtypes=none)</code> creates a callback. Keep a reference until native code stops calling it. Callback errors are captured; inspect <code>last_error</code> or call <code>raise_error()</code>. <code>clib.handle(value, destructor, owner=none)</code> associates a resource with a destructor.
+Loading a header named example.h looks for a matching shared library and reads function declarations to set signatures. Direct library loading does not infer signatures. Incorrect native signatures or expired pointers can crash the process.</p>
+<h2>Command line</h2>
+<p><code>nox --version</code> prints the version and <code>nox info</code> reports runtime, library and cache locations. <code>nox repl</code> opens the interactive prompt. <code>nox file.nox</code> runs a file.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-bash">nox init example --name example
+nox example
+nox fmt example
+nox lint example
+nox test example
+</code></pre></div>
+<p><code>init</code> creates nox.toml and main.nox without overwriting existing files. <code>fmt</code> (alias <code>format</code>) reformats files in place. <code>lint</code> checks syntax and reports possibly undefined names. Both accept files or directories.
+<code>test</code> runs test_*.nox and *_test.nox in the selected directory or explicitly named files. A test file passes when execution finishes without an error; use assert for checks.</p>
+<h2>Bytecode and diagnostics</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-bash">nox compile main.nox
+nox dump main.noxc
+nox profile main.nox
+nox clean . --dry-run
+nox clean .
+</code></pre></div>
+<p>Compile writes a .noxc file and accepts an optional output path. Dump writes a readable .dump file next to the bytecode. Profile runs code under the profiler. Clean removes <strong>noxcache</strong> directories; use dry-run to preview them.
+The runtime can fall back to AST execution for unsupported bytecode features when source is available. <code>--debug core</code> enables detailed runtime logs. <code>NOX_USE_BYTECODE=0</code> selects the AST path for source execution.</p>
+<h2>Packages and maintenance</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-bash">nox package install owner/repo
+nox package list
+nox package desc LibraryName
+nox package update all
+nox package certs update
+nox upgrade --check
+</code></pre></div>
+<p>Package commands install, describe, update and remove libraries. Certificate update refreshes the trusted CA bundle. Standalone builds also provide <code>nox upgrade</code> and <code>nox uninstall</code>; review the confirmation before applying changes.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="stdlib.html">Standard Library</a>
+          <span></span>
+          <a class="pager-btn" href="noxweb.html">NoxWeb</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.en.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>

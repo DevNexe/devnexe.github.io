@@ -1,0 +1,222 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Syntax - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="../index.html">Documentation</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Search in documentation..." aria-label="Search in documentation" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">EN</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="syntax.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="../ru/syntax.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../index.html">Overview</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Basics</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Getting Started</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Setup</a>
+    <a href="getting-started/first-program.html">First Program</a>
+    <a href="getting-started/patterns.html">Common Patterns</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html" class="active" aria-current="page">Syntax</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Blocks</a>
+    <a href="syntax/comments.html">Comments</a>
+    <a href="syntax/multiline-structures.html">Multiline Structures</a>
+    <a href="syntax/pass-statement.html">Pass Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Types</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Numbers & Strings</a>
+    <a href="types/string-slicing.html">String Slicing</a>
+    <a href="types/indexing-and-collections.html">Indexing & Collections</a>
+    <a href="types/none-type.html">None Type</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Control Flow</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">For Loops</a>
+    <a href="control-flow/repeat.html">Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Pass Statement</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Functions</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Define</a>
+    <a href="functions/multiline-calls.html">Multiline Calls</a>
+    <a href="functions/lambda.html">Lambda</a>
+    <a href="functions/variadic.html">Variadic Functions</a>
+    <a href="functions/returning-none.html">Returning None</a>
+    <a href="functions/decorators.html">Decorators</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html">Advanced</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">OOP</a>
+    <a href="modules.html">Modules</a>
+    <a href="errors.html">Errors</a>
+    <a href="stdlib.html">Stdlib</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Libraries</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>Syntax</h1>
+        </div>
+        <div id="page-body"><h1>Syntax</h1>
+<p>Nox uses line-oriented statements and indentation to group blocks. Identifiers may contain letters, digits and underscores and cannot begin with a digit. Keywords are case-sensitive. A # begins a comment outside a string.</p>
+<p>Assign values with <code>=</code>. Named variables also support compound assignments such as <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>, <code>//=</code>, <code>%=</code> and <code>**=</code>. Use <code>const name = value</code> to prevent rebinding. A comma-separated assignment can unpack a sequence.</p>
+<h2>Expressions</h2>
+<p>Arithmetic includes <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code> and <code>**</code>. Comparisons use <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code>, <code>in</code>, <code>not in</code>, <code>is</code> and <code>is not</code>. Combine conditions with <code>and</code>, <code>or</code> and <code>not</code>. Bitwise operators are <code>&amp;</code>, <code>|</code>, <code>^</code>, <code>&lt;&lt;</code> and <code>&gt;&gt;</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">first, *rest = [1, 2, 3]
+count = 0
+count += 1
+label = &quot;positive&quot; if count &gt; 0 else &quot;other&quot;
+display(first, rest, label)
+</code></pre></div>
+<p>Use parentheses to make precedence explicit. <code>??</code> is parsed as coalescing, but the current bytecode execution path can reject it. Prefer an explicit conditional expression for portable code. <code>:=</code> assigns a name within an expression.</p>
+<h2>Topics</h2><ul class="chapter-list"><li><a href="syntax/blocks.html">Blocks</a></li><li><a href="syntax/comments.html">Comments</a></li><li><a href="syntax/multiline-structures.html">Multiline Structures</a></li><li><a href="syntax/pass-statement.html">Pass Statement</a></li></ul></div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="getting-started/patterns.html">Common Patterns</a>
+          <span></span>
+          <a class="pager-btn" href="syntax/blocks.html">Blocks</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.en.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>

@@ -1,0 +1,256 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>NoxWeb - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="../index.html">Documentation</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Search in documentation..." aria-label="Search in documentation" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">EN</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="noxweb.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="../ru/noxweb.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../index.html">Overview</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Basics</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Getting Started</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Setup</a>
+    <a href="getting-started/first-program.html">First Program</a>
+    <a href="getting-started/patterns.html">Common Patterns</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html">Syntax</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Blocks</a>
+    <a href="syntax/comments.html">Comments</a>
+    <a href="syntax/multiline-structures.html">Multiline Structures</a>
+    <a href="syntax/pass-statement.html">Pass Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Types</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Numbers & Strings</a>
+    <a href="types/string-slicing.html">String Slicing</a>
+    <a href="types/indexing-and-collections.html">Indexing & Collections</a>
+    <a href="types/none-type.html">None Type</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Control Flow</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">For Loops</a>
+    <a href="control-flow/repeat.html">Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Pass Statement</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Functions</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Define</a>
+    <a href="functions/multiline-calls.html">Multiline Calls</a>
+    <a href="functions/lambda.html">Lambda</a>
+    <a href="functions/variadic.html">Variadic Functions</a>
+    <a href="functions/returning-none.html">Returning None</a>
+    <a href="functions/decorators.html">Decorators</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html">Advanced</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">OOP</a>
+    <a href="modules.html">Modules</a>
+    <a href="errors.html">Errors</a>
+    <a href="stdlib.html">Stdlib</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Libraries</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html" class="active" aria-current="page">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>NoxWeb</h1>
+        </div>
+        <div id="page-body"><h1>NoxWeb</h1>
+<p>NoxWeb builds HTTP applications with routes, blueprints, static files and templates. Connect the installed library with connect NoxWeb. The app uses the runtime HTTP server.</p>
+<h2>Application</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">connect NoxWeb
+app = NoxWeb.web()
+
+@app.get(&quot;/&quot;)
+define home(req):
+    result NoxWeb.html(&quot;&lt;h1&gt;Hello&lt;/h1&gt;&quot;)
+
+app.run(8080)
+</code></pre></div>
+<p>Routes can also be registered with <code>app.get(path, handler)</code>. The app supports <code>route</code>, <code>get</code>, <code>post</code>, <code>put</code>, <code>patch</code>, <code>delete</code>, <code>head</code> and <code>options</code>. The request provides method, path, query, params, headers, body and json.</p>
+<h2>Responses and templates</h2>
+<p><code>NoxWeb.text(body, status=200)</code>, <code>html</code>, <code>json</code>, <code>response(body, status, headers)</code>, <code>not_found</code> and <code>redirect</code> construct responses. <code>app.templates(path)</code> sets the template directory. <code>render_template(name, data)</code> replaces {{key}} placeholders with supplied strings; escape untrusted HTML before insertion.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">app.static(&quot;static&quot;)
+app.templates(&quot;templates&quot;)
+@app.get(&quot;/about&quot;)
+define about(req):
+    result NoxWeb.render_template(&quot;about.html&quot;, {&quot;name&quot;: &quot;Nox&quot;})
+</code></pre></div>
+<h2>Blueprints and server</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">bp = NoxWeb.blueprint()
+@bp.get(&quot;/ping&quot;)
+define ping(req):
+    result &quot;pong&quot;
+app.register(bp, &quot;/api&quot;)
+</code></pre></div>
+<p>Register a blueprint with an optional prefix. <code>app.log(false)</code> disables request logging. <code>app.run(port=8080, https=false, certfile=none, keyfile=none)</code> starts the server. HTTPS requires both certificate and key files. Relative static and template paths resolve from the directory containing the running code or the root passed to <code>web(root)</code>.</p>
+<h2>Request routing</h2>
+<p>Use angle brackets for a path segment parameter. The server matches the HTTP method and number of path segments, then puts captured values in <code>req.params</code>. Query parameters are in <code>req.query</code>; repeated values are returned as a list. <code>req.body</code> is decoded text and <code>req.json</code> is the parsed JSON body or none.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">connect NoxWeb
+app = NoxWeb.web()
+
+@app.get(&quot;/users/&lt;id&gt;&quot;)
+define user(req):
+    return_id = req.params[&quot;id&quot;]
+    result NoxWeb.json({&quot;id&quot;: return_id})
+
+@app.post(&quot;/items&quot;)
+define create_item(req):
+    result NoxWeb.json(req.json, 201)
+
+app.run(8080)
+</code></pre></div>
+<p>The HTTP server dispatches requests on threads. The current runtime shares interpreter state across handlers, so simultaneous requests can interfere with one another. Avoid relying on concurrent handler execution until the runtime provides isolation.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="advanced.html">Advanced Features</a>
+          <span></span>
+          <a class="pager-btn" href="noxgram.html">NoxGram</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.en.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>

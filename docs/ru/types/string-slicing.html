@@ -1,0 +1,218 @@
+﻿<!doctype html>
+<html lang="ru" data-root="../../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Срезы строк - Nox Docs</title>
+    <link rel="icon" href="../../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../../index.html">
+          <img class="topbar-logo" src="../../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="../overview.html">Документация</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Поиск в документации..." aria-label="Поиск в документации" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">RU</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="../../en/types/string-slicing.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="string-slicing.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../overview.html">Обзор</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Основы</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../getting-started.html">Быстрый старт</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="../getting-started/setup.html">Установка</a>
+    <a href="../getting-started/first-program.html">Первая программа</a>
+    <a href="../getting-started/patterns.html">Общие паттерны</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../syntax.html">Синтаксис</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="../syntax/blocks.html">Блоки</a>
+    <a href="../syntax/comments.html">Комментарии</a>
+    <a href="../syntax/multiline-structures.html">Многострочные структуры</a>
+    <a href="../syntax/pass-statement.html">Оператор Pass</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../types.html">Типы</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="numbers-and-strings.html">Числа и строки</a>
+    <a href="string-slicing.html" class="active" aria-current="page">Срезы строк</a>
+    <a href="indexing-and-collections.html">Индексирование и коллекции</a>
+    <a href="none-type.html">Тип None</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../control-flow.html">Управление потоком</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="../control-flow/if-else.html">If-Else</a>
+    <a href="../control-flow/for-loops.html">Цикл For</a>
+    <a href="../control-flow/repeat.html">Цикл Repeat</a>
+    <a href="../control-flow/match.html">Match</a>
+    <a href="../control-flow/pass-statement.html">Оператор Pass</a>
+    <a href="../control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="../control-flow/with.html">With</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../functions.html">Функции</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="../functions/define.html">Определение</a>
+    <a href="../functions/multiline-calls.html">Многострочные вызовы</a>
+    <a href="../functions/lambda.html">Lambda функции</a>
+    <a href="../functions/variadic.html">Функции с переменными аргументами</a>
+    <a href="../functions/returning-none.html">Возврат None</a>
+    <a href="../functions/decorators.html">Декораторы</a>
+    <a href="../functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../advanced.html">Продвинутое</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="../oop.html">ООП</a>
+    <a href="../modules.html">Модули</a>
+    <a href="../errors.html">Ошибки</a>
+    <a href="../stdlib.html">Стандартная библиотека</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Библиотеки</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>Срезы строк</h1>
+        </div>
+        <div id="page-body"><h1>Срезы строк</h1>
+<p>Срез записывается как start:stop:step. Правая граница не включается. Пропущенные границы означают края строки, отрицательные индексы отсчитываются с конца.</p>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">text = &quot;abcdef&quot;
+display(text[1:4])
+display(text[:3], text[3:])
+display(text[::2], text[::-1])
+</code></pre></div>
+<p>Та же запись работает со списками и кортежами. Нулевой шаг недопустим.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="numbers-and-strings.html">Числа и строки</a>
+          <span></span>
+          <a class="pager-btn" href="indexing-and-collections.html">Индексы и коллекции</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../../static/search.ru.js"></script>
+    <script src="../../static/docs.js"></script>
+  </body>
+</html>

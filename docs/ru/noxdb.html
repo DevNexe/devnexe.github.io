@@ -1,0 +1,236 @@
+﻿<!doctype html>
+<html lang="ru" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>NoxDB - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="overview.html">Документация</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Поиск в документации..." aria-label="Поиск в документации" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">RU</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="../en/noxdb.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="noxdb.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="overview.html">Обзор</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Основы</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Быстрый старт</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Установка</a>
+    <a href="getting-started/first-program.html">Первая программа</a>
+    <a href="getting-started/patterns.html">Общие паттерны</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html">Синтаксис</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Блоки</a>
+    <a href="syntax/comments.html">Комментарии</a>
+    <a href="syntax/multiline-structures.html">Многострочные структуры</a>
+    <a href="syntax/pass-statement.html">Оператор Pass</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Типы</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Числа и строки</a>
+    <a href="types/string-slicing.html">Срезы строк</a>
+    <a href="types/indexing-and-collections.html">Индексирование и коллекции</a>
+    <a href="types/none-type.html">Тип None</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Управление потоком</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">Цикл For</a>
+    <a href="control-flow/repeat.html">Цикл Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Оператор Pass</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Функции</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Определение</a>
+    <a href="functions/multiline-calls.html">Многострочные вызовы</a>
+    <a href="functions/lambda.html">Lambda функции</a>
+    <a href="functions/variadic.html">Функции с переменными аргументами</a>
+    <a href="functions/returning-none.html">Возврат None</a>
+    <a href="functions/decorators.html">Декораторы</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html">Продвинутое</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">ООП</a>
+    <a href="modules.html">Модули</a>
+    <a href="errors.html">Ошибки</a>
+    <a href="stdlib.html">Стандартная библиотека</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Библиотеки</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html" class="active" aria-current="page">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>NoxDB</h1>
+        </div>
+        <div id="page-body"><h1>NoxDB</h1>
+<p>NoxDB предоставляет SQLite через нативный мост, загружаемый с помощью clib. В комплекте находится нативная среда для Windows x64. Откройте файл базы или используйте :memory: для временной базы в памяти.</p>
+<h2>Соединения и запросы</h2>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">connect NoxDB
+db = NoxDB.open(&quot;:memory:&quot;)
+db.execute(&quot;CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT)&quot;)
+db.execute(&quot;INSERT INTO users (name) VALUES (?)&quot;, [&quot;Ada&quot;])
+db.commit()
+cursor = db.execute(&quot;SELECT id, name FROM users WHERE name = :name&quot;, {&quot;name&quot;: &quot;Ada&quot;})
+display(cursor.fetchone())
+cursor.close()
+db.close()
+</code></pre></div>
+<p><code>open(path, timeout=5)</code> разрешает относительные пути от каталога программы. Таймаут ожидания SQLite задаётся в секундах. Передавайте список для <code>?</code> или словарь для именованных параметров. Значения связывает SQLite.</p>
+<h2>Курсоры и строки</h2>
+<p>Соединение имеет <code>cursor</code>, <code>execute</code>, <code>executemany</code>, <code>executescript</code>, <code>commit</code>, <code>rollback</code> и <code>close</code>. Курсоры имеют <code>execute</code>, <code>executemany</code>, <code>fetchone</code>, <code>fetchmany</code>, <code>fetchall</code> и <code>close</code>. Доступны <code>description</code>, <code>rowcount</code>, <code>lastrowid</code> и <code>arraysize</code>. В конце <code>fetchone()</code> возвращает none.
+По умолчанию строки являются кортежами. Перед созданием курсоров задайте <code>db.row_factory = NoxDB.Row</code> для доступа по индексу и имени или <code>NoxDB.dict_row</code> для словарей.</p>
+<h2>Транзакции и ошибки</h2>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">db = NoxDB.open(&quot;:memory:&quot;)
+with db as connection:
+    connection.execute(&quot;CREATE TABLE items (id INTEGER)&quot;)
+    connection.executemany(&quot;INSERT INTO items VALUES (?)&quot;, [(1,), (2,)])
+db.close()
+</code></pre></div>
+<p>Контекст соединения фиксирует изменения при успехе и откатывает при ошибке. Закройте соединение отдельно. Executemany начинает транзакцию, если активной нет. <code>in_transaction</code> и <code>total_changes</code> показывают состояние. Ошибки включают <code>Error</code>, <code>DatabaseError</code>, <code>InterfaceError</code>, <code>IntegrityError</code>, <code>OperationalError</code>, <code>ProgrammingError</code>, <code>DataError</code>, <code>InternalError</code> и <code>NotSupportedError</code>.
+Метаданные доступны через <code>apilevel</code>, <code>threadsafety</code>, <code>paramstyle</code>, <code>sqlite_version</code> и <code>sqlite_version_info</code>.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="noxgram.html">NoxGram</a>
+          <span></span>
+          <a class="pager-btn" href=""></a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.ru.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>

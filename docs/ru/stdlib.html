@@ -1,0 +1,276 @@
+﻿<!doctype html>
+<html lang="ru" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Стандартная библиотека - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="overview.html">Документация</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Поиск в документации..." aria-label="Поиск в документации" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">RU</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="../en/stdlib.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="stdlib.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="overview.html">Обзор</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Основы</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Быстрый старт</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Установка</a>
+    <a href="getting-started/first-program.html">Первая программа</a>
+    <a href="getting-started/patterns.html">Общие паттерны</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html">Синтаксис</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Блоки</a>
+    <a href="syntax/comments.html">Комментарии</a>
+    <a href="syntax/multiline-structures.html">Многострочные структуры</a>
+    <a href="syntax/pass-statement.html">Оператор Pass</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Типы</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Числа и строки</a>
+    <a href="types/string-slicing.html">Срезы строк</a>
+    <a href="types/indexing-and-collections.html">Индексирование и коллекции</a>
+    <a href="types/none-type.html">Тип None</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Управление потоком</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">Цикл For</a>
+    <a href="control-flow/repeat.html">Цикл Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Оператор Pass</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Функции</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Определение</a>
+    <a href="functions/multiline-calls.html">Многострочные вызовы</a>
+    <a href="functions/lambda.html">Lambda функции</a>
+    <a href="functions/variadic.html">Функции с переменными аргументами</a>
+    <a href="functions/returning-none.html">Возврат None</a>
+    <a href="functions/decorators.html">Декораторы</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html">Продвинутое</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">ООП</a>
+    <a href="modules.html">Модули</a>
+    <a href="errors.html">Ошибки</a>
+    <a href="stdlib.html" class="active" aria-current="page">Стандартная библиотека</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Библиотеки</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>Стандартная библиотека</h1>
+        </div>
+        <div id="page-body"><h1>Стандартная библиотека</h1>
+<p>Среда предоставляет встроенные функции и модули для типовых задач. Подключайте модуль через connect; fs, string, network, regex и collections также доступны напрямую. Операции с файлами и сетью могут вызывать исключения.</p>
+<h2>Встроенные функции</h2>
+<p><code>display(...)</code> выводит значения, <code>input(prompt)</code> читает строку. <code>len</code> и <code>length</code> считают элементы. <code>range</code>, <code>enumerate</code>, <code>zip</code>, <code>iter</code> и <code>next</code> помогают при переборе. <code>sort</code>, <code>sum</code>, <code>min</code>, <code>max</code>, <code>any</code> и <code>all</code> работают с коллекциями.
+<code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>list</code>, <code>tuple</code>, <code>dict</code>, <code>set</code>, <code>bytes</code>, <code>bytearray</code> и <code>memoryview</code> создают или преобразуют значения. <code>type</code> и <code>istype</code> проверяют типы. <code>argv</code> содержит аргументы программы.</p>
+<h2>Файлы и пути</h2>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">fs.write(&quot;hello.txt&quot;, &quot;Hello&quot;)
+display(fs.read(&quot;hello.txt&quot;))
+display(fs.exists(&quot;hello.txt&quot;), fs.script_dir())
+</code></pre></div>
+<p><code>fs.read</code> и <code>fs.write</code> используют UTF-8. <code>read_bytes</code> и <code>write_bytes</code> работают с байтами. <code>mkdir(path, parents=true, exist_ok=true)</code>, <code>remove(path)</code> и <code>listdir(path=&quot;.&quot;)</code> управляют файлами и каталогами. <code>fs.path</code> возвращает объект пути. Для каталога программы используйте <code>fs.script_dir()</code>.
+<code>os.cwd()</code> и <code>os.listdir(path=&quot;.&quot;)</code> используют рабочий каталог процесса. <code>path.join(*parts)</code>, <code>basename</code>, <code>dirname</code> и <code>exists</code> помогают работать с путями.</p>
+<h2>Текст, данные и шаблоны</h2>
+<p><code>string.split(text, sep)</code>, <code>join(items, sep=&quot;&quot;)</code>, <code>lower</code>, <code>upper</code>, <code>replace</code> и <code>startswith</code> работают со строками. <code>json.encode</code> сериализует значения, <code>json.decode</code> разбирает JSON. В <code>regex</code> доступны <code>findall</code>, <code>search</code>, <code>match</code>, <code>sub</code>, <code>split</code> и <code>compile</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">connect json
+display(json.decode(json.encode({&quot;count&quot;: 3})))
+display(regex.findall(&quot;[0-9]+&quot;, &quot;a12 b34&quot;))
+</code></pre></div>
+<h2>Числа и время</h2>
+<p><code>math</code> содержит <code>abs</code>, <code>min</code>, <code>max</code>, <code>floor</code>, <code>ceil</code>, <code>sqrt</code>, <code>pow</code>, <code>sin</code>, <code>cos</code>, <code>tan</code> и <code>pi</code>. В <code>random</code> есть <code>random</code>, <code>randint</code>, <code>choice</code> и изменяющий список <code>shuffle</code>. <code>datetime.now()</code> и <code>today()</code> возвращают строки ISO. <code>time.now()</code> выдаёт миллисекунды от эпохи, <code>time.sleep(ms)</code> — асинхронный результат.</p>
+<h2>HTTP-запросы</h2>
+<p><code>network.request(method, url, ...)</code> принимает <code>params</code>, <code>headers</code>, <code>cookies</code>, <code>data</code>, <code>json_data</code>, <code>timeout</code> в секундах, <code>allow_redirects</code> и <code>verify</code>. Доступны сокращения <code>get</code>, <code>post</code>, <code>put</code>, <code>patch</code>, <code>delete</code>, <code>head</code> и <code>options</code>. HTTP-ошибки возвращаются в ответе, сетевые сбои могут вызывать исключения.</p>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">resp = network.get(&quot;https://example.com&quot;, timeout=10)
+if resp.ok:
+    display(resp.text)
+</code></pre></div>
+<p>Ответ содержит <code>status_code</code>, <code>status</code>, <code>ok</code>, <code>text</code>, <code>content</code>, <code>headers</code>, <code>url</code>, <code>reason</code>, <code>json()</code> и <code>raise_for_status()</code>. <code>network.Session()</code> сохраняет cookies между запросами; завершите работу через close. <code>network.serve</code> используется библиотекой NoxWeb.</p>
+<h2>Окружение и процессы</h2>
+<p><code>dotenv.load_dotenv</code> загружает переменные из файла, <code>dotenv_values</code> возвращает словарь, а <code>get</code>, <code>set</code>, <code>has</code> работают с окружением. <code>collections.count</code> считает элементы; доступны <code>Counter</code> и трейты Mapping, MutableMapping, Sequence, MutableSequence.</p>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">connect process
+p = process.run(&quot;nox&quot;, &quot;--version&quot;)
+code = p.wait()
+display(code, p.output())
+</code></pre></div>
+<p><code>process.run(executable, *args)</code> передаёт аргументы напрямую. <code>process.shell(command)</code> запускает системную оболочку; не подставляйте в команду непроверенный ввод. Объект процесса имеет <code>output()</code>, <code>alive()</code>, <code>stop()</code>, <code>kill()</code> и <code>wait()</code>.</p>
+<h2>Терминал и параллельность</h2>
+<p><code>richtext</code> предоставляет <code>style</code>, <code>color</code>, <code>bold</code>, <code>dim</code>, <code>italic</code>, <code>underline</code>, <code>strip</code> и <code>colors</code> для ANSI-текста. <code>threads.Thread(fn, *args)</code> создаёт обёртку потока; вызовите <code>start()</code> и <code>join()</code>. <code>threads.Lock()</code> имеет <code>acquire()</code> и <code>release()</code>. Псевдонимы async-модуля — <code>asyncio</code>, <code>Async</code>, <code>asyncIO</code> с функциями <code>create_task</code>, <code>gather</code>, <code>run</code> и <code>sleep</code>.</p>
+<h2>Нативный код</h2>
+<p><code>compiler.compile(source_path, output_path=none, is_cpp=false)</code> собирает разделяемую библиотеку доступным компилятором C или C++. <code>clib.load</code> загружает библиотеку или описание в заголовке. <code>clib.call</code> вызывает функцию по имени. Особенности памяти описаны в разделе «Расширенные возможности».</p>
+<h2>Операции с коллекциями</h2>
+<p>У списков есть <code>append</code>, <code>extend</code>, <code>insert</code>, <code>pop</code>, <code>remove</code>, <code>reverse</code> и <code>sort</code>. У словарей — <code>get</code>, <code>keys</code>, <code>values</code>, <code>items</code>, <code>update</code> и <code>pop</code>. Множества поддерживают <code>add</code>, <code>discard</code>, <code>union</code> и <code>intersection</code>. Строки имеют <code>split</code>, <code>join</code>, <code>replace</code>, <code>lower</code>, <code>upper</code>, <code>strip</code> и <code>find</code>; Nox также предоставляет <code>trim</code>, <code>contains</code>, <code>starts_with</code> и <code>ends_with</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">items = [3, 1, 2]
+items.sort()
+record = {&quot;name&quot;: &quot;Ada&quot;}
+display(record.get(&quot;missing&quot;, none), items)
+</code></pre></div>
+<h2>Файловые дескрипторы и окружение</h2>
+<p><code>open(path, mode=&quot;r&quot;)</code> возвращает текстовый файловый объект UTF-8. Используйте <code>with open(...) as file</code> для автоматического закрытия. Режимы <code>r</code>, <code>w</code> и <code>a</code> задают чтение, запись, добавление. Для байтов используйте <code>fs.read_bytes</code> и <code>fs.write_bytes</code>. <code>dotenv.load_dotenv(path=&quot;.env&quot;, override=false)</code> загружает переменные окружения, <code>dotenv.get(key, default=none)</code> читает их.</p>
+<h2>Пример HTTP</h2>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">session = network.Session()
+try:
+    response = session.post(&quot;https://example.com/api&quot;, json_data={&quot;name&quot;: &quot;Ada&quot;}, timeout=10)
+    display(response.status_code)
+finally:
+    session.close()
+</code></pre></div>
+<p>Используйте <code>json_data</code> для JSON и <code>data</code> для текста, байтов или словаря формы. Проверьте <code>ok</code> или вызовите <code>raise_for_status()</code> перед обработкой ответа. Отключение проверки TLS ослабляет безопасность соединения.</p>
+<h2>Задачи и потоки</h2>
+<div class="codeblock"><button class="copy" type="button">Копировать</button><pre><code class="language-nox">define work(n):
+    result n * n
+
+task = create_task(work, 5)
+results = run_async(gather([task]))
+display(results)
+</code></pre></div>
+<p><code>create_task</code> запускает функцию в фоновом потоке. Задача имеет <code>done()</code> и <code>result(timeout_ms=none)</code>. Поток из <code>threads.Thread</code> имеет <code>start()</code>, <code>join(timeout_ms=none)</code> и <code>is_alive()</code>. Защищайте общие изменяемые данные блокировкой и освобождайте её в finally.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="errors.html">Ошибки</a>
+          <span></span>
+          <a class="pager-btn" href="advanced.html">Расширенные возможности</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.ru.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>

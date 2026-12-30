@@ -114,7 +114,7 @@ button:hover {
 
 .topbar {
     height: 72px;
-    padding: 0 max(24px,calc((100vw - 1160px)/2));
+    padding: 0 24px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -203,8 +203,9 @@ button:hover {
     margin-left: 5px
 }
 
-.menu-toggle {
-    display: none
+.menu-toggle,
+.mobile-navigation {
+    display: none;
 }
 
 .hero {
@@ -891,8 +892,15 @@ button:hover {
     }
 
     .topbar {
-        height: 64px;
-        padding-inline:18px}
+        height: 58px;
+        padding-inline: 14px;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .topbar .brand {
+        gap: 8px;
+    }
 
     .menu-toggle {
         display: flex;
@@ -901,50 +909,74 @@ button:hover {
         align-items: center;
         justify-content: center;
         flex-direction: column;
-        gap: 5px;
+        gap: 4px;
+        background: var(--s1);
         border: 1px solid var(--border);
-        border-radius: 7px
+        border-radius: 9px;
+    }
+
+    .menu-toggle:hover {
+        background: var(--s2);
     }
 
     .menu-toggle span {
-        width: 14px;
-        height: 1px;
-        background: #bbb;
-        transition: transform .2s
+        width: 17px;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--t1);
+        transition: transform .2s, opacity .2s;
     }
 
     .menu-toggle[aria-expanded=true] span:first-child {
-        transform: translateY(3px) rotate(45deg)
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded=true] span:nth-child(2) {
+        opacity: 0;
     }
 
     .menu-toggle[aria-expanded=true] span:last-child {
-        transform: translateY(-3px) rotate(-45deg)
+        transform: translateY(-6px) rotate(-45deg);
     }
 
     .nav-links {
         display: none;
-        position: absolute;
-        top: 63px;
+    }
+
+    .mobile-navigation.is-open {
+        display: flex;
+        position: fixed;
+        top: 58px;
         left: 0;
         right: 0;
-        background: #171717;
-        padding: 18px;
+        z-index: 11;
+        max-height: calc(100dvh - 58px);
+        overflow-y: auto;
         flex-direction: column;
         align-items: stretch;
-        gap: 0;
-        border-bottom: 1px solid var(--border)
+        gap: 4px;
+        padding: 16px 18px 20px;
+        background: #171717;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 18px 30px #0005;
     }
 
-    .nav-links.is-open {
-        display: flex
+    .mobile-navigation a {
+        padding: 10px 12px;
+        color: var(--t1);
     }
 
-    .nav-links>a {
-        padding: 12px
+    .mobile-navigation .nav-github {
+        align-self: flex-start;
+        margin-top: 6px;
     }
 
-    .nav-github {
-        margin-top: 7px
+    .nav-close {
+        align-self: flex-end;
+        background: transparent;
+        font-size: 24px;
+        line-height: 1;
+        padding: 4px 10px;
     }
 
     .hero {

@@ -1,0 +1,276 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Standard Library - Nox Docs</title>
+    <link rel="icon" href="../static/icon.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nox_theme");
+          if (t === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-burger" id="topbar-burger" aria-label="Toggle sidebar" aria-controls="docs-sidebar" aria-expanded="false" type="button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <a class="topbar-brand" href="../../index.html">
+          <img class="topbar-logo" src="../static/icon.png" alt="" />
+          <span>Nox</span>
+        </a>
+        <span class="topbar-separator" aria-hidden="true">/</span>
+        <a class="topbar-sub" href="../index.html">Documentation</a>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <input id="docs-search-top" placeholder="Search in documentation..." aria-label="Search in documentation" />
+          <div id="search-popup" class="search-popup" hidden></div>
+        </div>
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-trigger" id="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-current" id="lang-current">EN</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-item" data-lang="en" data-href="stdlib.html" role="option" type="button">EN</button>
+            <button class="lang-item" data-lang="ru" data-href="../ru/stdlib.html" role="option" type="button">RU</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="theme-icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="docs-sidebar">
+        <button class="sidebar-toggle sidebar-corner" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav" id="sidebar-nav">
+          <div class="nav-section-group">
+  <div class="nav-section">
+    <a href="../index.html">Overview</a>
+  </div>
+</div>
+
+<div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Basics</span>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="getting-started.html">Getting Started</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="getting-started/setup.html">Setup</a>
+    <a href="getting-started/first-program.html">First Program</a>
+    <a href="getting-started/patterns.html">Common Patterns</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="syntax.html">Syntax</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="syntax/blocks.html">Blocks</a>
+    <a href="syntax/comments.html">Comments</a>
+    <a href="syntax/multiline-structures.html">Multiline Structures</a>
+    <a href="syntax/pass-statement.html">Pass Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="types.html">Types</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="types/numbers-and-strings.html">Numbers & Strings</a>
+    <a href="types/string-slicing.html">String Slicing</a>
+    <a href="types/indexing-and-collections.html">Indexing & Collections</a>
+    <a href="types/none-type.html">None Type</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="control-flow.html">Control Flow</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="control-flow/if-else.html">If-Else</a>
+    <a href="control-flow/for-loops.html">For Loops</a>
+    <a href="control-flow/repeat.html">Repeat</a>
+    <a href="control-flow/match.html">Match</a>
+    <a href="control-flow/pass-statement.html">Pass Statement</a>
+    <a href="control-flow/try-except-finally.html">Try / Except / Finally</a>
+    <a href="control-flow/with.html">With Statement</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="functions.html">Functions</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="functions/define.html">Define</a>
+    <a href="functions/multiline-calls.html">Multiline Calls</a>
+    <a href="functions/lambda.html">Lambda</a>
+    <a href="functions/variadic.html">Variadic Functions</a>
+    <a href="functions/returning-none.html">Returning None</a>
+    <a href="functions/decorators.html">Decorators</a>
+    <a href="functions/async-await.html">Async / Await</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="advanced.html">Advanced</a>
+    <span class="nav-toggle" role="button" tabindex="0" aria-expanded="false"></span>
+  </div>
+  <div class="nav-items">
+    <a href="oop.html">OOP</a>
+    <a href="modules.html">Modules</a>
+    <a href="errors.html">Errors</a>
+    <a href="stdlib.html" class="active" aria-current="page">Stdlib</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section no-border no-animation no-hover">
+    <span class="nav-section-title">Libraries</span>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxweb.html">NoxWeb</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxgram.html">NoxGram</a>
+  </div>
+</div>
+
+<div class="nav-section-group">
+  <div class="nav-section">
+    <a href="noxdb.html">NoxDB</a>
+  </div>
+</div>
+
+        </nav>
+      </aside>
+      <main class="content" id="page-content">
+        <div class="hero" id="page-hero">
+          <h1>Standard Library</h1>
+        </div>
+        <div id="page-body"><h1>Standard Library</h1>
+<p>The runtime supplies built-in functions and modules for common tasks. Connect a module with connect; fs, string, network, regex and collections are also available directly. File and network operations may raise errors, so handle failures at the boundary of your program.</p>
+<h2>Built-ins</h2>
+<p><code>display(...)</code> prints values and <code>input(prompt)</code> reads a line. <code>len</code> and <code>length</code> count elements. <code>range</code>, <code>enumerate</code>, <code>zip</code>, <code>iter</code> and <code>next</code> support iteration. <code>sort</code>, <code>sum</code>, <code>min</code>, <code>max</code>, <code>any</code> and <code>all</code> operate on collections.
+<code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>list</code>, <code>tuple</code>, <code>dict</code>, <code>set</code>, <code>bytes</code>, <code>bytearray</code> and <code>memoryview</code> construct or convert values. <code>type</code> and <code>istype</code> inspect them. <code>argv</code> contains arguments passed to the code.</p>
+<h2>Files and paths</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">fs.write(&quot;hello.txt&quot;, &quot;Hello&quot;)
+display(fs.read(&quot;hello.txt&quot;))
+display(fs.exists(&quot;hello.txt&quot;), fs.script_dir())
+</code></pre></div>
+<p><code>fs.read</code> and <code>fs.write</code> use UTF-8. <code>read_bytes</code> and <code>write_bytes</code> handle binary data. <code>mkdir(path, parents=true, exist_ok=true)</code>, <code>remove(path)</code> and <code>listdir(path=&quot;.&quot;)</code> manage files and directories. <code>fs.path</code> returns a path object. Relative fs paths are resolved by the runtime; use <code>fs.script_dir()</code> to locate the directory containing the running code.
+<code>os.cwd()</code> and <code>os.listdir(path=&quot;.&quot;)</code> use the process working directory. <code>path.join(*parts)</code>, <code>basename</code>, <code>dirname</code> and <code>exists</code> provide path helpers.</p>
+<h2>Text, data and patterns</h2>
+<p><code>string.split(text, sep)</code>, <code>join(items, sep=&quot;&quot;)</code>, <code>lower</code>, <code>upper</code>, <code>replace</code> and <code>startswith</code> operate on text. <code>json.encode</code> serializes values and <code>json.decode</code> parses JSON. <code>regex</code> provides <code>findall</code>, <code>search</code>, <code>match</code>, <code>sub</code>, <code>split</code> and <code>compile</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">connect json
+display(json.decode(json.encode({&quot;count&quot;: 3})))
+display(regex.findall(&quot;[0-9]+&quot;, &quot;a12 b34&quot;))
+</code></pre></div>
+<h2>Numbers and time</h2>
+<p><code>math</code> exports <code>abs</code>, <code>min</code>, <code>max</code>, <code>floor</code>, <code>ceil</code>, <code>sqrt</code>, <code>pow</code>, <code>sin</code>, <code>cos</code>, <code>tan</code> and <code>pi</code>. <code>random</code> exports <code>random</code>, <code>randint</code>, <code>choice</code> and in-place <code>shuffle</code>. <code>datetime.now()</code> and <code>today()</code> return ISO strings. <code>time.now()</code> returns epoch milliseconds and <code>time.sleep(ms)</code> returns an awaitable result.</p>
+<h2>HTTP</h2>
+<p><code>network.request(method, url, ...)</code> accepts <code>params</code>, <code>headers</code>, <code>cookies</code>, <code>data</code>, <code>json_data</code>, <code>timeout</code> in seconds, <code>allow_redirects</code> and <code>verify</code>. Convenience methods are <code>get</code>, <code>post</code>, <code>put</code>, <code>patch</code>, <code>delete</code>, <code>head</code> and <code>options</code>. HTTP error responses retain their status; transport failures may raise exceptions.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">resp = network.get(&quot;https://example.com&quot;, timeout=10)
+if resp.ok:
+    display(resp.text)
+</code></pre></div>
+<p>Responses expose <code>status_code</code>, <code>status</code>, <code>ok</code>, <code>text</code>, <code>content</code>, <code>headers</code>, <code>url</code>, <code>reason</code>, <code>json()</code> and <code>raise_for_status()</code>. <code>network.Session()</code> retains cookies across requests; close it when finished. <code>network.serve</code> is the HTTP server primitive used by NoxWeb.</p>
+<h2>Environment and processes</h2>
+<p><code>dotenv.load_dotenv</code> loads variables from a file, <code>dotenv_values</code> returns a mapping, and <code>get</code>, <code>set</code>, <code>has</code> access the environment. <code>collections.count</code> counts values; <code>Counter</code> and the Mapping, MutableMapping, Sequence and MutableSequence traits are available.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">connect process
+p = process.run(&quot;nox&quot;, &quot;--version&quot;)
+code = p.wait()
+display(code, p.output())
+</code></pre></div>
+<p><code>process.run(executable, *args)</code> passes arguments directly. <code>process.shell(command)</code> invokes the system shell; never concatenate untrusted input into a shell command. Process objects provide <code>output()</code>, <code>alive()</code>, <code>stop()</code>, <code>kill()</code> and <code>wait()</code>.</p>
+<h2>Terminal and concurrency</h2>
+<p><code>richtext</code> provides <code>style</code>, <code>color</code>, <code>bold</code>, <code>dim</code>, <code>italic</code>, <code>underline</code>, <code>strip</code> and <code>colors</code> for ANSI text. <code>threads.Thread(fn, *args)</code> creates a thread wrapper; call <code>start()</code> and <code>join()</code>. <code>threads.Lock()</code> provides <code>acquire()</code> and <code>release()</code>. Async aliases include <code>asyncio</code>, <code>Async</code> and <code>asyncIO</code> with <code>create_task</code>, <code>gather</code>, <code>run</code> and <code>sleep</code>.</p>
+<h2>Native code</h2>
+<p><code>compiler.compile(source_path, output_path=none, is_cpp=false)</code> builds a shared library using an available C or C++ compiler. <code>clib.load</code> loads a library or header description. <code>clib.call</code> invokes a named function. See the native interface section in Advanced for memory considerations.</p>
+<h2>Collection operations</h2>
+<p>Lists provide methods such as <code>append</code>, <code>extend</code>, <code>insert</code>, <code>pop</code>, <code>remove</code>, <code>reverse</code> and <code>sort</code>. Dictionaries provide <code>get</code>, <code>keys</code>, <code>values</code>, <code>items</code>, <code>update</code> and <code>pop</code>. Sets support <code>add</code>, <code>discard</code>, <code>union</code> and <code>intersection</code>. String methods include <code>split</code>, <code>join</code>, <code>replace</code>, <code>lower</code>, <code>upper</code>, <code>strip</code> and <code>find</code>; Nox also provides <code>trim</code>, <code>contains</code>, <code>starts_with</code> and <code>ends_with</code>.</p>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">items = [3, 1, 2]
+items.sort()
+record = {&quot;name&quot;: &quot;Ada&quot;}
+display(record.get(&quot;missing&quot;, none), items)
+</code></pre></div>
+<h2>File handles and environment</h2>
+<p><code>open(path, mode=&quot;r&quot;)</code> returns a UTF-8 text file object. Use <code>with open(...) as file</code> to close it automatically. Modes <code>r</code>, <code>w</code> and <code>a</code> select reading, writing and appending. Use <code>fs.read_bytes</code> and <code>fs.write_bytes</code> for binary data. <code>dotenv.load_dotenv(path=&quot;.env&quot;, override=false)</code> loads environment values; <code>dotenv.get(key, default=none)</code> reads them.</p>
+<h2>HTTP example</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">session = network.Session()
+try:
+    response = session.post(&quot;https://example.com/api&quot;, json_data={&quot;name&quot;: &quot;Ada&quot;}, timeout=10)
+    display(response.status_code)
+finally:
+    session.close()
+</code></pre></div>
+<p>Use <code>json_data</code> for JSON bodies and <code>data</code> for raw text, bytes or form dictionaries. Check <code>ok</code> or call <code>raise_for_status()</code> before consuming a response. Disabling TLS verification weakens connection security.</p>
+<h2>Tasks and threads</h2>
+<div class="codeblock"><button class="copy" type="button">Copy</button><pre><code class="language-nox">define work(n):
+    result n * n
+
+task = create_task(work, 5)
+results = run_async(gather([task]))
+display(results)
+</code></pre></div>
+<p><code>create_task</code> starts a callable on a background thread. A task provides <code>done()</code> and <code>result(timeout_ms=none)</code>. A thread created by <code>threads.Thread</code> provides <code>start()</code>, <code>join(timeout_ms=none)</code> and <code>is_alive()</code>. Protect shared mutable state with a lock and release it in finally.</p>
+</div>
+        <div class="pager" id="page-pager">
+          <a class="pager-btn" href="errors.html">Errors</a>
+          <span></span>
+          <a class="pager-btn" href="advanced.html">Advanced Features</a>
+        </div>
+      </main>
+    </div>
+    <script type="application/json" id="docs-search-index">[]</script>
+    <script src="../static/search.en.js"></script>
+    <script src="../static/docs.js"></script>
+  </body>
+</html>
